@@ -2,7 +2,8 @@
   margin: 0;
   padding: 0;
   box-sizing: border-box;
-  font-family: Arial, Helvetica, sans-serif;
+  /* font-family: Arial, Helvetica, sans-serif; */
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol";
 }
 .homepage {
   background-image: url(images/coffe\ background\ img.png);
@@ -142,7 +143,7 @@
 }
 /* 3RD COFFEES PAGE */
 .coffees {
-  height: 110vh;
+  height: 100vh;
   width: 100vw;
   display: flex;
   flex-direction: column;
@@ -160,28 +161,229 @@
   justify-content: center;
   align-items: center;
 }
-.coffees-container {
+.coffees{
+    height: 100vh;
+    width: 100%;
+    background-color: red;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+}
+.coffees .coffees-header{
+    height:15vh;
+    width: 100%;
+    background-color: green;
+}
+.coffees .coffees-main{
+    height: 85vh;
+    width: 90vw;
+    background-color: cadetblue;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+}
+.coffees .coffees-main .card{
+height: 85%;
+width: 24%;
+background-color: blue;
+}
+.coffees .coffees-main .card .card-img img{
+    height: 60%;
+    width: 100%;
+    
+}
+.coffees .coffees-main .card .card-content{
+    height: 40%;
+    width: 100%;
+    background-color: wheat;
+    object-fit: fill;
+}
+.left-button{
+    height: 50px;
+    width: 50px;
+    background-color:blueviolet;
+    position: absolute;
+    top: 50%;
+    left: 5px;
+}
+.right-button{
+    height: 50px;
+    width: 50px;
+    background-color:blueviolet;
+    position: absolute;
+     top: 50%;
+    right: 5px;
+}
+/* CUSTOMERS PAGE  */
+
+.customers{
+  height: 100vh;
+  width: 100vw;
+  background-color:white;
+  position: relative;
+
+}
+.customers .customers-headers{
+  width: 100%;
+  height: 140px;
+  background-color: white;
+  color: darkslategrey;
   display: flex;
-  justify-content: space-between;
+  justify-content:start;
+  align-items: end;
+  font-size: 25px;
+  padding-left: 100px;
+  font: weight 50px;
+}
+.customers .customer-card {
+height:40% ;
+width: 70%;
+background-color:white ;
+display: flex;
+justify-content: center;
+align-items: center;
+gap: 50px ;
+}
+.customers .customers-image .customers-image .img{
+  height: 100%;
+  width: 100%;
+}
+.customers .customer-card .customers-statement{
+  background-color:white;
+  width: 60%;
+  color:darkslategrey;
+}
+.customers .customer-blog{
+  width: 100%;
+  height: 70px;
+  background-color:white;
+  color: darkslategrey;
+  font-size: 25px;
+  padding-left: 145px;
+  margin-top: 90px;
+}
+.leftblog-button{
+  height: 60px;
+  width: 60px;
+  background-color: darkslategrey;
+  position:absolute;
+  right: 20px;
+  top: 40%;
+  
+}
+.rightblog-button{
+  height: 60px;
+  width: 60px;
+  background-color: darkslategrey;
+  position: absolute;
+  right:20px;
+  top: 50%;
+}
+/* OUR BLOG PAGE  */
+.our-blog{
+  height: 130vh;
+  width: 100vw;
+  background-color:transparent;
+  display:flex;
   align-items: center;
-  background-color: blue;
+  justify-content: center;
+}
+
+.our-blog .blog-cards{
+  height: 120vh;
+  width: 80%;
+  background-color:transparent;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+}
+.our-blog .blog-cards .card{
+  height: 610px;
+  width: 60%;
+  background-color: transparent;
+}
+.our-blog .blog-cards .card .card-img img{
+height: 60%;
+width: 100%;
+background-size: cover;
+
+}
+.our-blog .blog-cards .card .blog-content{
+  background-color: transparent;
+  height: 35%;
+  width: 100%;
+  padding: 30px;
+}
+.our-blog .blog-button{
+  height: 60px;
+  width:160px;
+  border-radius: 10px;
+  background-color: white;
+  color: red;
+  border-color: red;
+  margin-top: 15px;
+  margin-left: 200px;
+}
+/* FORM PAGE */
+.form{
   height: 90vh;
-  width: 90vw;
+  width: 100vw;
+  background-color: transparent;
+display: flex;
+flex-direction: column;
+align-items: center;
+justify-content: center;
 }
-.coffees .coffees-container .card {
-  height: 70vh;
-  width: 22%;
-  background-color: palevioletred;
-}
-.coffees-container .card .card-image img {
+.form .form-heading{
+  height: 10vh;
   width: 100%;
-  height: 60%;
-  /* background-color: brown; */
-  background-size: cover;
+  background-color: #fff;
+  display: flex;
+  justify-content: center;
+  align-items: end;
+  color: #252525;
+  padding-top: 30px;
 }
-.coffees-container .card .card-content {
-  background-color: black;
-  color: beige;
-  height: 40%;
+.form .form-heading {
+  font-size: 24px;
+}
+.form .form-main{
+  height: 60vh;
+  width: 50vw;
+  background-color: transparent;
+  border: none;
+  margin-top: 60px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+.form-main input{
+  height: 50px;
   width: 100%;
+  background-color: #EFEFEF;
+  border: none;
+  border-radius: 25px;
+   padding: 10px 0 0 20px ;
+  font-size: 20px;
+  margin-top: 20px;
+}
+.form-main textarea{
+  width: 100%;
+  background-color: #EFEFEF;
+  border: none;
+  border-radius: 25px;
+  text-align: start;
+  font-size: 20px;
+  margin-top: 20px;
+  padding: 50px 0 0 30px;
+}
+.form-main .form-submit{
+  color: white;
+  background-color: red;
+  /* width: 200px; */
 }
